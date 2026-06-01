@@ -1,15 +1,40 @@
+# IDE - Android Studio & IntelliJ
+.idea/
 *.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
+*.iws
+.project
+.classpath
+.settings/
+gen/
+out/
 .externalNativeBuild
 .cxx
 local.properties
+captures/
+.navigation/
+
+# Gradle
+.gradle/
+build/
+/*/build/
+
+# Kotlin
+.kotlin/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Keystores
+*.jks
+*.keystore
+*.p12
+
+# Google Services
+google-services.json
+
+# Secrets
+secrets.properties
